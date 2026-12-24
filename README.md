@@ -59,5 +59,9 @@ is_pay = net_pay_flag(vsh, phi, sw)
 ## Repository
 
 ```
-No1MLEngineer/haql-wireline (private)
+haql-lab/haql-wireline
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
